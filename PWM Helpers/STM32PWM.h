@@ -1,7 +1,7 @@
 #ifndef STM32PWM_H
 #define STM32PWM_H
 
-#include "main.h"
+#include "tim.h"
 
 typedef struct {
     TIM_HandleTypeDef *htim;

@@ -1,5 +1,5 @@
-#ifndef STM32PWM_H
-#define STM32PWM_H
+#ifndef ROVESERVO_H
+#define ROVESERVO_H
 
 #include "tim.h"
 

@@ -1,4 +1,4 @@
-#include "STM32PWM.h"
+#include "RoveServo.h"
 
 uint8_t Servo_Init_Custom(Servo_t *servo, TIM_HandleTypeDef *htim, uint32_t channel, uint16_t min_us, uint16_t max_us, uint16_t max_angle) {
     if (servo == NULL || htim == NULL) {
